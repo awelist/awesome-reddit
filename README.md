@@ -56,6 +56,8 @@ Automated moderation suites, community bots, auto-responders, and content queues
 
 Tools and datasets for extracting historical threads, processing real-time comment streams, and analyzing community trends.
 
+- [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/) — Hosted, read-only Reddit MCP server and web chat that returns recent posts, keyword thread search, trending posts, and subreddit activity to AI clients such as Claude, ChatGPT, and Cursor.
+
 ### Archive & Historical Datasets
 
 - [Pushshift Reddit Archive](https://github.com/pushshift/api) — Historical dataset archive indexing billions of Reddit posts and comments for academic and social science research.
